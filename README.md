@@ -1,6 +1,6 @@
 <!-- ================= SUMMER BANNER ================= -->
 <p align="center">
-  <img src="cmbyn-banner.svg" width="100%" alt="drewdestar, summer 1983 in northern Italy. A blue field, a yellow handwritten name, two bicycles by the villa. I build bots, games and small shops on the internet." />
+  <img src="cmbyn-banner.svg" width="100%" alt="drewdestar. A blue summer sky over northern Italy, a yellow handwritten name, two bicycles resting by a villa wall." />
 </p>
 
 <p align="center">
@@ -11,117 +11,143 @@
 <!-- ================= THE FILM ================= -->
 <p align="center">
   <i>Call me by your name and I'll call you by mine.</i><br />
-  <sub>After the film Call Me by Your Name, Luca Guadagnino, 2017.</sub>
+  <sub>Luca Guadagnino, 2017, after the novel by André Aciman.</sub>
 </p>
 
-<!-- ================= THE VILLA ================= -->
-<h2 align="center">The villa</h2>
+<!-- ================= ARRIVING ================= -->
+<h2 align="center">Arriving</h2>
 
 <p align="center">
-  Hi, I'm Andrèw. I'm 16, a student in Jakarta, and I build things on the internet.
-  This page is my villa: a Discord server, a web game, a small shop, and a language,
-  all growing under one summer sun.
+  Andrèw, sixteen, from Jakarta. I spend my days making things for the internet.
+  A Discord server full of bots. A game you can play in a browser. A small shop
+  that runs on Telegram. And a language of my own, still growing.
+  This page is where all of it lives, the way a house holds a whole summer.
 </p>
 
 <p align="center">
-  <sub>Summer 1983, somewhere in northern Italy. Elio, seventeen, and Oliver, twenty-four. One villa, two bicycles.</sub>
+  <sub>The film this page is named after takes place in the summer of 1983, in a villa
+  in northern Italy, where a seventeen-year-old and a twenty-four-year-old share
+  a pool, a piano, and two bicycles.</sub>
 </p>
 
 ---
 
-<!-- ================= THIS SUMMER ================= -->
-<h2 align="center">This summer</h2>
+<!-- ================= AROUND THE HOUSE ================= -->
+<h2 align="center">Around the house</h2>
 
 <p align="center">
-  <b>NEWR Adventure</b>: a Discord RPG, 51 slash commands, one character shared
-  between Discord, Telegram, and the web game at
-  <a href="https://adventure.newrlabs.web.id">adventure.newrlabs.web.id</a>. Live, and still growing.
-  Play it on <a href="https://discord.gg/vZU3KzEh6a">Discord</a> or on Telegram at
-  <a href="https://t.me/NEWRAdventureBot">@NEWRAdventureBot</a>.<br />
-  <b>newr</b>: a language I am building. One readable source, seven readable outputs.<br />
-  <b>NEWR LABS bots</b>: Support, AI, Music, Reminder, Social, Stats, Guardian and Clip,
-  all running on my own server.<br />
-  <b>Drèw Store</b>: a Telegram shop for premium accounts, with its own admin bot.<br />
-  <b>newrlabs</b>: my little corner of the web, at
+  <b>NEWR Adventure</b> is a roleplaying game that lives in three places at once:
+  a Discord server, a Telegram bot, and a web page at
+  <a href="https://adventure.newrlabs.web.id">adventure.newrlabs.web.id</a>,
+  with one character following you between them. Fifty-one slash commands,
+  and more arriving as the summer goes on.
+  You can step in through <a href="https://discord.gg/vZU3KzEh6a">Discord</a>
+  or through <a href="https://t.me/NEWRAdventureBot">@NEWRAdventureBot</a> on Telegram.<br />
+  <b>newr</b> is a language I am writing myself. You write once, in one readable
+  source, and it comes out in seven languages.<br />
+  <b>NEWR LABS bots</b> keep my Discord server running: Support, AI, Music,
+  Reminder, Social, Stats, Guardian, and Clip, each with its own job.<br />
+  <b>Drèw Store</b> is a small Telegram shop for premium accounts, run with
+  its own admin bot behind the counter.<br />
+  <b>newrlabs</b> is the address where my corner of the internet lives:
   <a href="https://newrlabs.my.id">newrlabs.my.id</a>.
 </p>
 
 <p align="center">
-  <sub>One stubborn piece: the game bridge runs through tunnels that rotate every ten minutes,
-  so a stable address is still on my list.</sub>
+  <sub>One thing still refuses to sit still: the game bridge reaches the internet
+  through tunnels that change address every ten minutes, so there is no fixed
+  address to write down yet.</sub>
 </p>
 
-<!-- ================= THE SUMMER SO FAR ================= -->
-<h2 align="center">The summer so far</h2>
+<!-- ================= DAY AFTER DAY ================= -->
+<h2 align="center">Day after day</h2>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=drewdestar&background=faf3e3&border=0a66ac&border_radius=10&stroke=f2c230&ring=f2c230&fire=f2c230&currStreakNum=0a66ac&currStreakLabel=7a6a58&sideNums=0a66ac&sideLabels=7a6a58&dates=7a6a58" alt="streak" />
 </p>
 
-<!-- ================= ON THE DESK ================= -->
-<h2 align="center">On the desk</h2>
+<!-- ================= THE DESK BY THE WINDOW ================= -->
+<h2 align="center">The desk by the window</h2>
+
+<table align="center">
+  <tr>
+    <td><a href="https://github.com/drewdestar/NEWR-Adventure-discord"><b>NEWR-Adventure-discord</b></a></td>
+    <td>The roleplaying game itself, fifty-one slash commands deep, with a world shared by Discord, Telegram, and the web.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/drewdestar/newr"><b>newr</b></a></td>
+    <td>A language I am building, where one readable source turns into seven.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/drewdestar/discord-py-skills"><b>discord-py-skills</b></a></td>
+    <td>Skills and a starter kit for teaching AI agents to build Discord bots.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/drewdestar/NEWR-Adventure-Admin-discord"><b>NEWR-Adventure-Admin-discord</b></a></td>
+    <td>The companion that runs the game from behind the curtain: events, the economy, and the player tools.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/drewdestar/NEWR-Support-discord"><b>NEWR-Support-discord</b></a></td>
+    <td>The front desk of the server. Tickets, applications, and the verify flow live here.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/drewdestar/NEWR-AI-discord"><b>NEWR-AI-discord</b></a></td>
+    <td>An AI that answers, remembers, and keeps one shared brain for the whole server.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/drewdestar/NEWR-Music-discord"><b>NEWR-Music-discord</b></a></td>
+    <td>The record player in the corner, streaming music through Lavalink.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/drewdestar/newr-bridge-url"><b>newr-bridge-url</b></a></td>
+    <td>A single file that always knows where the bridge is right now.</td>
+  </tr>
+</table>
+
+<!-- ================= THE RECORD PLAYER ================= -->
+<h2 align="center">The record player</h2>
 
 <p align="center">
-  <a href="https://github.com/drewdestar/NEWR-Adventure-discord"><b>NEWR-Adventure-discord</b></a>: the Discord RPG, 51 slash commands, shared world with the web game.<br />
-  <br />
-  <a href="https://github.com/drewdestar/newr"><b>newr</b></a>: a new language for a new era. One readable source, seven readable outputs.<br />
-  <br />
-  <a href="https://github.com/drewdestar/discord-py-skills"><b>discord-py-skills</b></a>: agent skills and a starter kit for building Discord bots with discord.py.<br />
-  <br />
-  <a href="https://github.com/drewdestar/NEWR-Adventure-Admin-discord"><b>NEWR-Adventure-Admin-discord</b></a>: the admin companion, events, economy and player tools.<br />
-  <br />
-  <a href="https://github.com/drewdestar/NEWR-Support-discord"><b>NEWR-Support-discord</b></a>: server support bot, tickets, applications, verify flow.<br />
-  <br />
-  <a href="https://github.com/drewdestar/NEWR-AI-discord"><b>NEWR-AI-discord</b></a>: the server's AI bot, answers, memory, and a shared brain.<br />
-  <br />
-  <a href="https://github.com/drewdestar/NEWR-Music-discord"><b>NEWR-Music-discord</b></a>: music for the server, streaming through Lavalink.<br />
-  <br />
-  <a href="https://github.com/drewdestar/newr-bridge-url"><b>newr-bridge-url</b></a>: the one file that always knows where the game bridge lives.
-</p>
-
-<!-- ================= THE SOUNDTRACK ================= -->
-<h2 align="center">The soundtrack</h2>
-
-<p align="center">
-  The tools that play while I work.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0a66ac?style=for-the-badge&logo=python&logoColor=white&labelColor=083a5e" />
-  <img src="https://img.shields.io/badge/JavaScript-0a66ac?style=for-the-badge&logo=javascript&logoColor=white&labelColor=083a5e" />
-  <img src="https://img.shields.io/badge/Node.js-0a66ac?style=for-the-badge&logo=node.js&logoColor=white&labelColor=083a5e" />
-  <img src="https://img.shields.io/badge/Bash-0a66ac?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=083a5e" />
-  <img src="https://img.shields.io/badge/discord.py-0a66ac?style=for-the-badge&logo=discord&logoColor=white&labelColor=083a5e" />
-  <img src="https://img.shields.io/badge/SQLite-0a66ac?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=083a5e" />
-</p>
-
-<!-- ================= STILL LEARNING ================= -->
-<h2 align="center">Still learning</h2>
-
-<p align="center">
-  Python and Discord.py in production, on bots people actually use.<br />
-  JavaScript and the browser, by building the Adventure web game.<br />
-  English, olympiad prep, one competition at a time.
-</p>
-
-<!-- ================= WHERE TO FIND ME ================= -->
-<h2 align="center">Where to find me</h2>
-
-<p align="center">
-  <a href="https://discord.gg/vZU3KzEh6a"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://t.me/Drewstore_bot"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://instagram.com/mcu2y"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.threads.net/@mcu2y"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" /></a>
-  <a href="https://youtube.com/@zxvx4u"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  These are the tools I reach for while I work.
 </p>
 
 <p align="center">
-  <b>NEWR LABS</b> is my Discord server, 140 members, home to all the bots and the game.
-  That's where everything above happens.
+  <img src="https://img.shields.io/badge/Python-0a66ac?style=for-the-badge&logo=python&logoColor=white&labelColor=083a5e" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-0a66ac?style=for-the-badge&logo=javascript&logoColor=white&labelColor=083a5e" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-0a66ac?style=for-the-badge&logo=node.js&logoColor=white&labelColor=083a5e" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Bash-0a66ac?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=083a5e" alt="Bash" />
+  <img src="https://img.shields.io/badge/discord.py-0a66ac?style=for-the-badge&logo=discord&logoColor=white&labelColor=083a5e" alt="discord.py" />
+  <img src="https://img.shields.io/badge/SQLite-0a66ac?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=083a5e" alt="SQLite" />
+</p>
+
+<!-- ================= WHAT I AM LEARNING ================= -->
+<h2 align="center">What I am learning</h2>
+
+<p align="center">
+  Python and discord.py, learned by running bots that real people use every day.<br />
+  JavaScript and the browser, learned by building the Adventure web game piece by piece.<br />
+  English, learned by entering olympiads and seeing how far each one goes.
+</p>
+
+<!-- ================= LETTERS ================= -->
+<h2 align="center">Letters</h2>
+
+<p align="center">
+  The fastest way to reach me is the Discord server. NEWR LABS has
+  a hundred and forty members, and every bot and game on this page lives there.
+  If something on this page catches your eye, that is where it is happening.
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/vZU3KzEh6a"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://t.me/Drewstore_bot"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://instagram.com/mcu2y"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.threads.net/@mcu2y"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" /></a>
+  <a href="https://youtube.com/@zxvx4u"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
 <!-- ================= FOOTER ================= -->
 <p align="center">
-  <i>made slowly, in the summer light.</i><br />
-  <i>Later!</i>
+  <i>Put together slowly, under a northern Italian sun.</i><br />
+  <i>The summer ends. The work stays.</i>
 </p>
