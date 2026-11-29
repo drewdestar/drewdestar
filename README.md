@@ -1,6 +1,6 @@
 <!-- ================= SUMMER BANNER ================= -->
 <p align="center">
-  <img src="cmbyn-banner.svg" width="100%" alt="drewdestar. A blue summer sky over northern Italy, a yellow handwritten name, two bicycles resting by a villa wall." />
+  <img src="cmbyn-banner.png" width="100%" alt="drewdestar. A blue summer sky over northern Italy, a yellow handwritten name, two bicycles resting by a villa wall." />
 </p>
 
 <p align="center">
