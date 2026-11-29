@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="drewdestar, summer 1983 in northern Italy. A blue field, a yellow handwritten name, two bicycles by the villa. I build bots, games and small shops on the internet.">
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EDD9A0"/>
+      <stop offset="1" stop-color="#E0C48A"/>
+    </linearGradient>
+    <g id="bike" stroke="#FAF3E3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="14"/>
+      <circle cx="58" cy="0" r="14"/>
+      <path d="M0,0 L28,-22 L58,0"/>
+      <path d="M28,-22 L48,-22"/>
+      <path d="M58,0 L50,-20"/>
+      <path d="M24,-26 L32,-26"/>
+      <path d="M50,-20 L56,-24"/>
+    </g>
+  </defs>
+  <!-- poster blue field, about three quarters of the image -->
+  <rect width="1280" height="230" fill="#0A66AC"/>
+  <!-- summer scene strip -->
+  <rect x="0" y="230" width="1280" height="90" fill="url(#field)"/>
+  <path d="M0,246 Q320,230 640,242 T1280,238 V320 H0 Z" fill="#9A9B62" opacity="0.65"/>
+  <!-- cypress trees -->
+  <g fill="#55603A">
+    <path d="M985,320 C980,290 982,268 985,244 C988,268 990,290 985,320 Z"/>
+    <path d="M1215,320 C1211,296 1212,276 1215,254 C1218,276 1219,296 1215,320 Z"/>
+  </g>
+  <!-- villa -->
+  <g>
+    <rect x="1140" y="240" width="10" height="14" fill="#B45A3C"/>
+    <rect x="1050" y="262" width="110" height="58" fill="#F6E7C8" stroke="#D9C49A" stroke-width="1"/>
+    <polygon points="1040,262 1170,262 1152,244 1058,244" fill="#C96F4A"/>
+    <g fill="#7FA3B8">
+      <path d="M1068,296 v-14 a8,8 0 0 1 16,0 v14 Z"/>
+      <path d="M1100,296 v-14 a8,8 0 0 1 16,0 v14 Z"/>
+    </g>
+    <rect x="1132" y="292" width="16" height="28" fill="#8A5A3B"/>
+  </g>
+  <!-- two bicycles, Elio and Oliver -->
+  <use href="#bike" x="520" y="300"/>
+  <use href="#bike" x="645" y="300"/>
+  <!-- peaches on the ground -->
+  <g>
+    <ellipse cx="72" cy="288" rx="16" ry="7" fill="#7A7D4A" transform="rotate(-18 72 288)"/>
+    <circle cx="58" cy="300" r="11" fill="#F2A65A"/>
+    <circle cx="84" cy="304" r="10" fill="#E8835A"/>
+    <circle cx="72" cy="309" r="9" fill="#F6B25E"/>
+    <circle cx="54" cy="296" r="3" fill="#FDF6E3" opacity="0.7"/>
+  </g>
+  <!-- text -->
+  <text x="64" y="38" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" letter-spacing="3" fill="#FAF3E3">SUMMER 1983 · NORTHERN ITALY · CREMA</text>
+  <text x="62" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-style="italic" fill="#F2C230">drewdestar</text>
+  <text x="64" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#FFFFFF">Call me by your name and I'll call you by mine.</text>
+  <rect x="64" y="178" width="252" height="34" rx="17" fill="#9E4A2C"/>
+  <text x="190" y="200" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#FAF3E3">elio · oliver · two bicycles</text>
+  <text x="300" y="312" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2" fill="#4A3428">PYTHON · DISCORD · WEB</text>
+</svg>
