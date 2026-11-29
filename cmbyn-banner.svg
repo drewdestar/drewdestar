@@ -1,56 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="drewdestar, summer 1983 in northern Italy. A blue field, a yellow handwritten name, two bicycles by the villa. I build bots, games and small shops on the internet.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="drewdestar, summer 1983 in northern Italy. A blue sky over golden fields, a villa with two bicycles, peaches in the foreground.">
   <defs>
-    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#EDD9A0"/>
-      <stop offset="1" stop-color="#E0C48A"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A66AC"/>
+      <stop offset="0.55" stop-color="#14649F"/>
+      <stop offset="0.78" stop-color="#2E7FB8"/>
+      <stop offset="1" stop-color="#8FC3E0"/>
     </linearGradient>
-    <g id="bike" stroke="#FAF3E3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="0" cy="0" r="14"/>
-      <circle cx="58" cy="0" r="14"/>
-      <path d="M0,0 L28,-22 L58,0"/>
-      <path d="M28,-22 L48,-22"/>
-      <path d="M58,0 L50,-20"/>
-      <path d="M24,-26 L32,-26"/>
-      <path d="M50,-20 L56,-24"/>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FBE89A" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#FBE89A" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#FBE89A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EBCB7E"/>
+      <stop offset="0.7" stop-color="#DDB96A"/>
+      <stop offset="1" stop-color="#C9A55E"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8EBC9"/>
+      <stop offset="1" stop-color="#EFD9A8"/>
+    </linearGradient>
+    <radialGradient id="peach" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#F6B25E"/>
+      <stop offset="1" stop-color="#E8835A"/>
+    </radialGradient>
+    <g id="bike" fill="none" stroke="#2E2620" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="44" cy="4" rx="58" ry="5" fill="#6B4A1F" opacity="0.22" stroke="none"/>
+      <circle cx="0" cy="0" r="20" stroke-width="3.5"/>
+      <circle cx="88" cy="0" r="20" stroke-width="3.5"/>
+      <g stroke-width="1.2" opacity="0.8">
+        <path d="M0,0 L14,14 M0,0 L-14,14 M0,0 L14,-14 M0,0 L-14,-14"/>
+        <path d="M88,0 L102,14 M88,0 L74,14 M88,0 L102,-14 M88,0 L74,-14"/>
+      </g>
+      <circle cx="0" cy="0" r="3" fill="#2E2620" stroke="none"/>
+      <circle cx="88" cy="0" r="3" fill="#2E2620" stroke="none"/>
+      <path d="M0,0 L34,1 L16,-25 Z M34,1 L78,-23 M16,-25 L78,-23 M78,-23 L88,0" stroke-width="3"/>
+      <path d="M78,-23 L84,-30 M80,-31 L92,-29" stroke-width="3"/>
+      <path d="M8,-28 L24,-28" stroke-width="4"/>
+      <circle cx="34" cy="1" r="3.5" fill="#2E2620" stroke="none"/>
+    </g>
+    <g id="cypress">
+      <path d="M0,0 C-10,-28 -12,-62 -7,-92 C-4,-108 -1,-120 0,-130 C1,-120 4,-108 7,-92 C12,-62 10,-28 0,0 Z" fill="#3F5230"/>
+      <path d="M0,-8 C-3,-34 -3,-66 0,-96 C3,-66 3,-34 0,-8 Z" fill="#5A6B3F" opacity="0.7"/>
     </g>
   </defs>
-  <!-- poster blue field, about three quarters of the image -->
-  <rect width="1280" height="230" fill="#0A66AC"/>
-  <!-- summer scene strip -->
-  <rect x="0" y="230" width="1280" height="90" fill="url(#field)"/>
-  <path d="M0,246 Q320,230 640,242 T1280,238 V320 H0 Z" fill="#9A9B62" opacity="0.65"/>
-  <!-- cypress trees -->
-  <g fill="#55603A">
-    <path d="M985,320 C980,290 982,268 985,244 C988,268 990,290 985,320 Z"/>
-    <path d="M1215,320 C1211,296 1212,276 1215,254 C1218,276 1219,296 1215,320 Z"/>
+
+  <!-- sky -->
+  <rect width="1280" height="242" fill="url(#sky)"/>
+  <!-- sun -->
+  <circle cx="1080" cy="64" r="50" fill="url(#sunGlow)"/>
+  <circle cx="1080" cy="64" r="22" fill="#F2C230"/>
+  <circle cx="1080" cy="64" r="22" fill="none" stroke="#D9A41F" stroke-width="2" opacity="0.8"/>
+  <!-- birds -->
+  <g stroke="#083A5E" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.55">
+    <path d="M672,72 q6,-6 12,0 q6,-6 12,0"/>
+    <path d="M720,56 q5,-5 10,0 q5,-5 10,0"/>
+    <path d="M768,82 q6,-6 12,0 q6,-6 12,0"/>
   </g>
+  <!-- distant hills, atmospheric perspective -->
+  <path d="M0,215 Q240,188 480,208 T960,200 T1280,212 V242 H0 Z" fill="#B7CDBD" opacity="0.85"/>
+  <path d="M0,232 Q300,206 620,224 T1280,222 V242 H0 Z" fill="#93B394"/>
+  <!-- tiny cypress silhouettes on the far hill -->
+  <g fill="#7A9A7A" opacity="0.55">
+    <path d="M300,218 C298,210 298,204 300,198 C302,204 302,210 300,218 Z"/>
+    <path d="M344,220 C342,211 342,205 344,198 C346,205 346,211 344,220 Z"/>
+  </g>
+  <!-- golden field -->
+  <rect x="0" y="235" width="1280" height="85" fill="url(#field)"/>
+  <g stroke="#C9A55E" stroke-width="2" opacity="0.35" fill="none">
+    <path d="M0,258 Q400,250 800,260 T1280,256"/>
+    <path d="M0,278 Q500,272 900,280 T1280,276"/>
+  </g>
+  <!-- dirt path from the villa door, curving toward the viewer -->
+  <path d="M1048,300 C1030,310 990,316 940,320 L1030,320 C1060,312 1085,306 1095,300 Z" fill="#E3CFA0" opacity="0.85" stroke="#C9A55E" stroke-width="1" stroke-opacity="0.5"/>
+
+  <!-- villa shadow -->
+  <ellipse cx="1065" cy="303" rx="150" ry="7" fill="#6B4A1F" opacity="0.18"/>
   <!-- villa -->
   <g>
-    <rect x="1140" y="240" width="10" height="14" fill="#B45A3C"/>
-    <rect x="1050" y="262" width="110" height="58" fill="#F6E7C8" stroke="#D9C49A" stroke-width="1"/>
-    <polygon points="1040,262 1170,262 1152,244 1058,244" fill="#C96F4A"/>
-    <g fill="#7FA3B8">
-      <path d="M1068,296 v-14 a8,8 0 0 1 16,0 v14 Z"/>
-      <path d="M1100,296 v-14 a8,8 0 0 1 16,0 v14 Z"/>
+    <rect x="940" y="170" width="250" height="130" fill="url(#wall)" stroke="#D9C49A" stroke-width="1"/>
+    <polygon points="925,170 1205,170 1185,140 945,140" fill="#C96F4A"/>
+    <g stroke="#A85A3A" stroke-width="1.5" opacity="0.5">
+      <path d="M960,142 L956,170"/>
+      <path d="M990,142 L988,170"/>
+      <path d="M1020,142 L1020,170"/>
+      <path d="M1050,142 L1052,170"/>
+      <path d="M1080,142 L1084,170"/>
+      <path d="M1110,142 L1116,170"/>
+      <path d="M1140,142 L1148,170"/>
     </g>
-    <rect x="1132" y="292" width="16" height="28" fill="#8A5A3B"/>
+    <path d="M925,170 L1205,170" stroke="#A85A3A" stroke-width="2"/>
+    <rect x="1152" y="126" width="15" height="16" fill="#B45A3C"/>
+    <rect x="1149" y="122" width="21" height="5" fill="#9E4A2C"/>
+    <!-- upper windows with shutters -->
+    <g fill="#7FA3B8" stroke="#FAF3E3" stroke-width="1.5">
+      <path d="M971,222 v-16 a11,11 0 0 1 22,0 v16 Z"/>
+      <path d="M1054,222 v-16 a11,11 0 0 1 22,0 v16 Z"/>
+      <path d="M1137,222 v-16 a11,11 0 0 1 22,0 v16 Z"/>
+    </g>
+    <g fill="#5E7A5A">
+      <rect x="962" y="202" width="7" height="20" rx="1"/>
+      <rect x="995" y="202" width="7" height="20" rx="1"/>
+      <rect x="1045" y="202" width="7" height="20" rx="1"/>
+      <rect x="1078" y="202" width="7" height="20" rx="1"/>
+      <rect x="1128" y="202" width="7" height="20" rx="1"/>
+      <rect x="1161" y="202" width="7" height="20" rx="1"/>
+    </g>
+    <g stroke="#FFFFFF" stroke-width="1.5" opacity="0.6">
+      <path d="M977,214 L984,207"/>
+      <path d="M1060,214 L1067,207"/>
+      <path d="M1143,214 L1150,207"/>
+    </g>
+    <!-- flower box under the middle window -->
+    <rect x="1043" y="224" width="44" height="7" fill="#8A5A3B"/>
+    <circle cx="1052" cy="222" r="2.5" fill="#F2C230"/>
+    <circle cx="1065" cy="221" r="2.5" fill="#E8835A"/>
+    <circle cx="1078" cy="222" r="2.5" fill="#FAF3E3"/>
+    <!-- lower windows with shutters -->
+    <g fill="#7FA3B8" stroke="#FAF3E3" stroke-width="1.5">
+      <path d="M971,282 v-16 a11,11 0 0 1 22,0 v16 Z"/>
+      <path d="M1137,282 v-16 a11,11 0 0 1 22,0 v16 Z"/>
+    </g>
+    <g fill="#5E7A5A">
+      <rect x="962" y="262" width="7" height="20" rx="1"/>
+      <rect x="995" y="262" width="7" height="20" rx="1"/>
+      <rect x="1128" y="262" width="7" height="20" rx="1"/>
+      <rect x="1161" y="262" width="7" height="20" rx="1"/>
+    </g>
+    <!-- door -->
+    <path d="M1053,300 v-24 a12,12 0 0 1 24,0 v24 Z" fill="#8A5A3B"/>
+    <circle cx="1072" cy="288" r="1.8" fill="#F2C230"/>
+    <rect x="1048" y="300" width="34" height="5" fill="#D9C49A"/>
   </g>
-  <!-- two bicycles, Elio and Oliver -->
-  <use href="#bike" x="520" y="300"/>
-  <use href="#bike" x="645" y="300"/>
-  <!-- peaches on the ground -->
+  <!-- cypress trees -->
+  <ellipse cx="858" cy="302" rx="14" ry="4" fill="#6B4A1F" opacity="0.2"/>
+  <use href="#cypress" transform="translate(858,302)"/>
+  <ellipse cx="1258" cy="302" rx="12" ry="4" fill="#6B4A1F" opacity="0.2"/>
+  <use href="#cypress" transform="translate(1258,302) scale(0.95)"/>
+  <!-- hay bale resting in the field -->
   <g>
-    <ellipse cx="72" cy="288" rx="16" ry="7" fill="#7A7D4A" transform="rotate(-18 72 288)"/>
-    <circle cx="58" cy="300" r="11" fill="#F2A65A"/>
-    <circle cx="84" cy="304" r="10" fill="#E8835A"/>
-    <circle cx="72" cy="309" r="9" fill="#F6B25E"/>
-    <circle cx="54" cy="296" r="3" fill="#FDF6E3" opacity="0.7"/>
+    <ellipse cx="787" cy="302" rx="48" ry="4" fill="#6B4A1F" opacity="0.2"/>
+    <rect x="745" y="282" width="85" height="18" rx="9" fill="#D9A95C" stroke="#B98A45" stroke-width="1.5"/>
+    <ellipse cx="745" cy="291" rx="5" ry="9" fill="#C9A55E"/>
+    <ellipse cx="830" cy="291" rx="5" ry="9" fill="#C9A55E"/>
+    <g stroke="#B98A45" stroke-width="2" opacity="0.9">
+      <path d="M768,283 L768,299"/>
+      <path d="M790,282 L790,300"/>
+      <path d="M812,283 L812,299"/>
+    </g>
+  </g>
+  <!-- two bicycles -->
+  <use href="#bike" x="460" y="296"/>
+  <use href="#bike" x="600" y="296"/>
+  <!-- peaches in the foreground -->
+  <g>
+    <ellipse cx="100" cy="312" rx="26" ry="5" fill="#6B4A1F" opacity="0.22"/>
+    <ellipse cx="140" cy="314" rx="22" ry="4.5" fill="#6B4A1F" opacity="0.22"/>
+    <circle cx="98" cy="298" r="15" fill="url(#peach)"/>
+    <circle cx="132" cy="302" r="13" fill="url(#peach)"/>
+    <circle cx="112" cy="308" r="12" fill="url(#peach)"/>
+    <ellipse cx="92" cy="292" rx="4" ry="2.5" fill="#FDF6E3" opacity="0.8" transform="rotate(-30 92 292)"/>
+    <ellipse cx="126" cy="296" rx="3.5" ry="2" fill="#FDF6E3" opacity="0.8" transform="rotate(-30 126 296)"/>
+    <path d="M112,286 q6,-8 14,-8 q-2,8 -10,10 Z" fill="#5E7A5A"/>
+  </g>
+  <!-- grass strokes and small flowers -->
+  <g stroke="#7A7D4A" stroke-width="2" stroke-linecap="round">
+    <path d="M200,318 q1,-8 3,-10"/>
+    <path d="M240,318 q1,-7 2,-9"/>
+    <path d="M330,318 q1,-8 3,-10"/>
+    <path d="M380,318 q1,-7 2,-9"/>
+    <path d="M760,318 q1,-8 3,-10"/>
+    <path d="M800,318 q1,-7 2,-9"/>
+    <path d="M1180,318 q1,-8 3,-10"/>
+    <path d="M1225,318 q1,-7 2,-9"/>
+  </g>
+  <g>
+    <circle cx="220" cy="312" r="2.5" fill="#F2C230"/>
+    <circle cx="360" cy="310" r="2.5" fill="#E8835A"/>
+    <circle cx="780" cy="312" r="2.5" fill="#FAF3E3"/>
+    <circle cx="1200" cy="310" r="2.5" fill="#F2C230"/>
   </g>
   <!-- text -->
-  <text x="64" y="38" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" letter-spacing="3" fill="#FAF3E3">SUMMER 1983 · NORTHERN ITALY · CREMA</text>
-  <text x="62" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-style="italic" fill="#F2C230">drewdestar</text>
-  <text x="64" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#FFFFFF">Call me by your name and I'll call you by mine.</text>
-  <rect x="64" y="178" width="252" height="34" rx="17" fill="#9E4A2C"/>
-  <text x="190" y="200" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#FAF3E3">elio · oliver · two bicycles</text>
-  <text x="300" y="312" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2" fill="#4A3428">PYTHON · DISCORD · WEB</text>
+  <text x="64" y="42" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" letter-spacing="3" fill="#FAF3E3">SUMMER 1983 · NORTHERN ITALY · CREMA</text>
+  <text x="62" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-style="italic" fill="#F2C230">drewdestar</text>
+  <text x="64" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#FFFFFF">Call me by your name and I'll call you by mine.</text>
+  <rect x="64" y="180" width="252" height="34" rx="17" fill="#9E4A2C"/>
+  <text x="190" y="202" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#FAF3E3">elio · oliver · two bicycles</text>
 </svg>
