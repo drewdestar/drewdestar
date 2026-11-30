@@ -1,6 +1,6 @@
 <!-- ================= SUMMER BANNER ================= -->
 <p align="center">
-  <img src="cmbyn-banner.png" width="100%" alt="drewdestar. A blue summer sky over northern Italy, a yellow handwritten name, two bicycles resting by a villa wall." />
+  <img src="cmbyn-banner.png" width="100%" alt="drewdestar. The ruins of the Grotte di Catullo above Lake Garda, a yellow handwritten name, and the question: is it better to speak or to die?" />
 </p>
 Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, via Wikimedia Commons.
 
@@ -11,6 +11,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 
 <!-- ================= THE FILM ================= -->
 <p align="center">
+  <i>Somewhere in northern Italy, 1983.</i><br />
   <i>Call me by your name and I'll call you by mine.</i><br />
   <sub>Luca Guadagnino, 2017, after the novel by André Aciman.</sub>
 </p>
@@ -19,10 +20,10 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 <h2 align="center">Arriving</h2>
 
 <p align="center">
-  Andrèw, sixteen, from Jakarta. I spend my days making things for the internet.
-  A Discord server full of bots. A game you can play in a browser. A small shop
-  that runs on Telegram. And a language of my own, still growing.
-  This page is where all of it lives, the way a house holds a whole summer.
+  Andrèw, sixteen, from Jakarta. Every summer has an arrival, and this page is
+  mine: a Discord server full of bots, a game you can play in a browser, a small
+  shop that runs on Telegram, and a language of my own, still growing.
+  Everything I make lives here, the way a house holds a whole summer.
 </p>
 
 <p align="center">
@@ -45,7 +46,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   You can step in through <a href="https://discord.gg/vZU3KzEh6a">Discord</a>
   or through <a href="https://t.me/NEWRAdventureBot">@NEWRAdventureBot</a> on Telegram.<br />
   <b>newr</b> is a language I am writing myself. You write once, in one readable
-  source, and it comes out in seven languages.<br />
+  source, and it comes out in eight languages.<br />
   <b>NEWR LABS bots</b> keep my Discord server running: Support, AI, Music,
   Reminder, Social, Stats, Guardian, and Clip, each with its own job.<br />
   <b>Drèw Store</b> is a small Telegram shop for premium accounts, run with
@@ -64,11 +65,19 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 <h2 align="center">Day after day</h2>
 
 <p align="center">
+  Every day leaves a mark, the way a summer does.
+</p>
+
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=drewdestar&background=faf3e3&border=0a66ac&border_radius=10&stroke=f2c230&ring=f2c230&fire=f2c230&currStreakNum=0a66ac&currStreakLabel=7a6a58&sideNums=0a66ac&sideLabels=7a6a58&dates=7a6a58" alt="streak" />
 </p>
 
 <!-- ================= THE DESK BY THE WINDOW ================= -->
 <h2 align="center">The desk by the window</h2>
+
+<p align="center">
+  This is where the work happens, while the afternoon goes golden outside.
+</p>
 
 <table align="center">
   <tr>
@@ -77,7 +86,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   </tr>
   <tr>
     <td><a href="https://github.com/drewdestar/newr"><b>newr</b></a></td>
-    <td>A language I am building, where one readable source turns into seven.</td>
+    <td>A language I am building, where one readable source turns into eight.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/drewdestar/discord-py-skills"><b>discord-py-skills</b></a></td>
@@ -109,7 +118,8 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 <h2 align="center">The record player</h2>
 
 <p align="center">
-  These are the tools I reach for while I work.
+  Sufjan Stevens on the record player, Mystery of Love and Visions of Gideon,
+  while the code compiles. These are the tools I reach for while I work.
 </p>
 
 <p align="center">
@@ -127,7 +137,8 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 <p align="center">
   Python and discord.py, learned by running bots that real people use every day.<br />
   JavaScript and the browser, learned by building the Adventure web game piece by piece.<br />
-  English, learned by entering olympiads and seeing how far each one goes.
+  English, learned by entering olympiads and seeing how far each one goes.<br />
+  The way Elio learns the piano: by playing it every day.
 </p>
 
 <!-- ================= LETTERS ================= -->
@@ -150,5 +161,6 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 <!-- ================= FOOTER ================= -->
 <p align="center">
   <i>Put together slowly, under a northern Italian sun.</i><br />
-  <i>The summer ends. The work stays.</i>
+  <i>The summer ends. The work stays.</i><br />
+  <i>I remember everything.</i>
 </p>
