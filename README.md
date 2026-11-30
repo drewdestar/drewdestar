@@ -13,7 +13,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 <p align="center">
   <i>Somewhere in northern Italy, 1983.</i><br />
   <i>Call me by your name and I'll call you by mine.</i><br />
-  <sub>Luca Guadagnino, 2017, after the novel by André Aciman.</sub>
+  <sub>Call Me by Your Name, Luca Guadagnino, 2017, after the novel by André Aciman. Shot on location in Lombardy, on 35mm film.</sub>
 </p>
 
 <!-- ================= ARRIVING ================= -->
@@ -33,6 +33,57 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 </p>
 
 ---
+
+<!-- ================= THE PLACES ================= -->
+<h2 align="center">The places</h2>
+
+<p align="center">
+  The film was shot where it is set, on location in Lombardy, in the spring of
+  2016. These are the real places, in the order the summer visits them.
+</p>
+
+<table align="center">
+  <tr>
+    <td><b>Villa Albergoni, Moscazzano</b></td>
+    <td>3 Via Montodine. The Perlman villa, where almost the whole film happens: breakfasts in the garden, volleyball by the pool, the piano, the peach. The pool was built for the film, and no peach trees grew on the estate, the peaches were brought in.</td>
+  </tr>
+  <tr>
+    <td><b>Crema, Piazza del Duomo</b></td>
+    <td>The town square under the Torrazzo, where Elio cycles Oliver in to open a bank account, and meets Marzia in the colonnade.</td>
+  </tr>
+  <tr>
+    <td><b>Pandino war memorial</b></td>
+    <td>Monumento ai Caduti, where Elio asks, "Is it better to speak or to die?", shot in one take.</td>
+  </tr>
+  <tr>
+    <td><b>Fontanile Quarantina, Capralba</b></td>
+    <td>The secret spot, where the water running down from the mountains is freezing. The first kiss, in the tall grass.</td>
+  </tr>
+  <tr>
+    <td><b>Laghetto dei Riflessi, Ricengo</b></td>
+    <td>The pond of reflections, where they slip off for a late-night swim after the disco. Bathing is prohibited there now.</td>
+  </tr>
+  <tr>
+    <td><b>Sirmione, Grotte di Catullo</b></td>
+    <td>Roman ruins above Lake Garda, where the statue is pulled from the water and the two shake hands through its arm, then swim at Jamaica Beach below.</td>
+  </tr>
+  <tr>
+    <td><b>Bergamo, Città Alta</b></td>
+    <td>The final three days: golden stone lanes, the drunken night, the kiss at the street fountain.</td>
+  </tr>
+  <tr>
+    <td><b>Cascate del Serio, Valbondione</b></td>
+    <td>The triple waterfall, 315 metres, filmed in half an hour. The dam releases it only a few times a year, so most summer days it is a trickle.</td>
+  </tr>
+  <tr>
+    <td><b>Pizzighettone station</b></td>
+    <td>Called "Clusone" in the film. The farewell on the sunny platform, and the train pulling away.</td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>The film's Lake Garda is Sirmione only. Gargnano, sometimes named by mistake, is not a filming location.</sub>
+</p>
 
 <!-- ================= AROUND THE HOUSE ================= -->
 <h2 align="center">Around the house</h2>
@@ -119,7 +170,8 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 
 <p align="center">
   Sufjan Stevens on the record player, Mystery of Love and Visions of Gideon,
-  while the code compiles. These are the tools I reach for while I work.
+  with the Psychedelic Furs waiting for the disco. These are the tools I reach
+  for while I work.
 </p>
 
 <p align="center">
@@ -145,9 +197,10 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 <h2 align="center">Letters</h2>
 
 <p align="center">
-  The fastest way to reach me is the Discord server. NEWR LABS has
-  a hundred and forty members, and every bot and game on this page lives there.
-  If something on this page catches your eye, that is where it is happening.
+  Every summer ends at a station. The fastest way to reach me is the Discord
+  server. NEWR LABS has a hundred and forty members, and every bot and game
+  on this page lives there. If something on this page catches your eye, that
+  is where it is happening.
 </p>
 
 <p align="center">
@@ -163,4 +216,11 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   <i>Put together slowly, under a northern Italian sun.</i><br />
   <i>The summer ends. The work stays.</i><br />
   <i>I remember everything.</i>
+</p>
+
+<p align="center">
+  <sub>About this page: the places above are the film's real locations, checked
+  one by one. The yellow lettering follows Chen Li's hand lettering for the
+  film's poster, which was drawn by hand, not set in a font. The film was shot
+  on Kodak Vision3 500T, through a single 35mm lens.</sub>
 </p>
