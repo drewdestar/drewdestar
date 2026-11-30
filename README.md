@@ -2,6 +2,7 @@
 <p align="center">
   <img src="cmbyn-banner.png" width="100%" alt="drewdestar. A blue summer sky over northern Italy, a yellow handwritten name, two bicycles resting by a villa wall." />
 </p>
+Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, via Wikimedia Commons.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=drewdestar&label=VISITORS&style=for-the-badge&color=0a66ac&labelColor=083a5e" alt="visitors" />
