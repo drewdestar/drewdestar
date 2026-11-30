@@ -1,4 +1,4 @@
-<!-- ================= SUMMER BANNER ================= -->
+<!-- Summer banner -->
 <p align="center">
   <img src="cmbyn-banner.png" width="100%" alt="drewdestar. The ruins of the Grotte di Catullo above Lake Garda, a yellow handwritten name, and the question: is it better to speak or to die?" />
 </p>
@@ -9,14 +9,14 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   <img src="https://img.shields.io/github/followers/drewdestar?style=for-the-badge&color=0a66ac&labelColor=083a5e&logo=github&label=FOLLOWERS" alt="followers" />
 </p>
 
-<!-- ================= THE FILM ================= -->
+<!-- The film -->
 <p align="center">
   <i>Somewhere in northern Italy, 1983.</i><br />
   <i>Call me by your name and I'll call you by mine.</i><br />
   <sub>Call Me by Your Name, Luca Guadagnino, 2017, after the novel by André Aciman. Shot on location in Lombardy, on 35mm film.</sub>
 </p>
 
-<!-- ================= ARRIVING ================= -->
+<!-- Arriving -->
 <h2 align="center">Arriving</h2>
 
 <p align="center">
@@ -34,7 +34,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
 
 ---
 
-<!-- ================= THE PLACES ================= -->
+<!-- The places -->
 <h2 align="center">The places</h2>
 
 <p align="center">
@@ -85,7 +85,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   <sub>The film's Lake Garda is Sirmione only. Gargnano, sometimes named by mistake, is not a filming location.</sub>
 </p>
 
-<!-- ================= AROUND THE HOUSE ================= -->
+<!-- Around the house -->
 <h2 align="center">Around the house</h2>
 
 <p align="center">
@@ -112,7 +112,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   address to write down yet.</sub>
 </p>
 
-<!-- ================= DAY AFTER DAY ================= -->
+<!-- Day after day -->
 <h2 align="center">Day after day</h2>
 
 <p align="center">
@@ -123,7 +123,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=drewdestar&background=faf3e3&border=0a66ac&border_radius=10&stroke=f2c230&ring=f2c230&fire=f2c230&currStreakNum=0a66ac&currStreakLabel=7a6a58&sideNums=0a66ac&sideLabels=7a6a58&dates=7a6a58" alt="streak" />
 </p>
 
-<!-- ================= THE DESK BY THE WINDOW ================= -->
+<!-- The desk by the window -->
 <h2 align="center">The desk by the window</h2>
 
 <p align="center">
@@ -165,7 +165,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   </tr>
 </table>
 
-<!-- ================= THE RECORD PLAYER ================= -->
+<!-- The record player -->
 <h2 align="center">The record player</h2>
 
 <p align="center">
@@ -183,7 +183,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   <img src="https://img.shields.io/badge/SQLite-0a66ac?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=083a5e" alt="SQLite" />
 </p>
 
-<!-- ================= WHAT I AM LEARNING ================= -->
+<!-- What I am learning -->
 <h2 align="center">What I am learning</h2>
 
 <p align="center">
@@ -193,7 +193,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   The way Elio learns the piano: by playing it every day.
 </p>
 
-<!-- ================= LETTERS ================= -->
+<!-- Letters -->
 <h2 align="center">Letters</h2>
 
 <p align="center">
@@ -211,7 +211,7 @@ Banner photo: Grotte di Catullo, Sirmione, by Wolfgang Moroder, CC BY-SA 4.0, vi
   <a href="https://youtube.com/@zxvx4u"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
-<!-- ================= FOOTER ================= -->
+<!-- Footer -->
 <p align="center">
   <i>Put together slowly, under a northern Italian sun.</i><br />
   <i>The summer ends. The work stays.</i><br />
